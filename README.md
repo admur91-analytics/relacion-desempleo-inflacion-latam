@@ -54,8 +54,8 @@ Los coeficientes se calcularon en Excel con todos los años que tienen dato en a
 | México | -0,455 | 0,207 | 26 | |
 
 ![Desempleo vs. inflación, 6 países](capturas/dispersion_general.png)
-![Desempleo vs. inflación, México](capturas/dispersion_mexico.png)
-![Desempleo vs. inflación, Brasil](capturas/dispersion_brasil.png)
+![Desempleo vs. inflación, México](capturas/dispersion_Mexico.png)
+![Desempleo vs. inflación, Brasil](capturas/dispersion_Brasil.png)
 ![Tabla de resultados](capturas/tabla_resultados.png)
 
 ### Lo que muestran los datos
